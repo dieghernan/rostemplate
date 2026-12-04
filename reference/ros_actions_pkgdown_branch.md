@@ -58,8 +58,8 @@ if (!dir.exists(pkg)) {
 }
 ros_actions_pkgdown_branch(pkg)
 #> ✔ Adding "^docs$", "^_pkgdown\\.yml$", "^_pkgdown\\.yaml$", "^\\.github$", and
-#>   "^pkgdown$" to /tmp/Rtmp9a6wHd/pkgdown-branch/.Rbuildignore.
+#>   "^pkgdown$" to /tmp/RtmpGnHFGz/pkgdown-branch/.Rbuildignore.
 #> ✔ Adding "*.html", "R-version", and "depends.Rds" to
-#>   /tmp/Rtmp9a6wHd/pkgdown-branch/.github/.gitignore.
+#>   /tmp/RtmpGnHFGz/pkgdown-branch/.github/.gitignore.
 #> ✔ ¡Proceso completado!
 ```
